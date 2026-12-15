@@ -1,0 +1,12 @@
+=== INPUT FILE: tests/syntax1.c ===
+  1 | int a = 5
+  2 | a = a + 1;
+
+=== LEXICAL PHASE ===
+  10 tokens produced, no lexical errors.
+
+=== LEFT-MOST DERIVATION ===
+
+  SYNTAX ERROR at 2:1 - unexpected 'a' while parsing <TermP>; expected one of: '+', '-', '*', '/', '%', '==', '!=', '<', '>', '<=', '>=', ')', ';'
+  hint: a ';' may be missing after '5' at 1:9
+=== SYNTAX RESULT: REJECTED - syntax error(s) found ===
